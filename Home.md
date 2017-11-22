@@ -14,3 +14,6 @@ Some details:
 * Actually not running properly mainly because acoustic values are not right.
 * Only use default sound card at 8kHz@16bits for the development. 
 * Developed on Xubuntu, not yet tested on windows or mac.
+
+![SC1](https://github.com/devtibo/fretiaa/blob/master/screenShots/ScreenShot1.png)
+![SC2](https://github.com/devtibo/fretiaa/blob/master/screenShots/ScreenShot2.png)
