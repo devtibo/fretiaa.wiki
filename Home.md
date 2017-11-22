@@ -1,8 +1,8 @@
 # FRETIAA
 ## -- Free REal TIme Audio Analyzer --
 
-pronounced  \fʁe.ti.ja\ ("frétilla", which means wagged in french)
-also accept \fʁe.s.ia\ (which means nothing I thing )
+_pronounced  \fʁe.ti.ja\ ("frétilla", which means wagged in french)_
+_also accept \fʁe.s.ia\ (which means nothing I thing )_
 
 ***
 
