@@ -10,7 +10,7 @@ This is an initial repo. The code still a bit bugged
 
 
 Some details: 
-* This is my first QT program and my first use of git/github, so be indulgent ;)
+* This is my first Qt program and my first use of git/github, so be indulgent ;)
 * A this moment, not running properly mainly because acoustic values are not right.
 * Only use default sound card at 8kHz@16bits for the development. 
 * Developed on Xubuntu, not yet tested on windows or mac.
