@@ -4,9 +4,9 @@
 pronounced  \fʁe.ti.ja\ ("frétilla", which means wagged in french)
 also accept \fʁe.s.ia\ (which means nothing I thing )
 
-
-* This is my first QT program, so be indulgent ;)
-
+this is an inital repo. the code still a bit bigged
+Some details :+1: 
+* This is my first QT program and my first use of git/github, so be indulgent ;)
 * Actually not running properly mainly because acoustic values are not right.
 * Only use default sound card at 8kHz@16bits for the development. 
 * Developed on Xubuntu, not yet tested on windows or mac.
