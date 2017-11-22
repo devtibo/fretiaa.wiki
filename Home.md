@@ -6,7 +6,7 @@ also accept \fʁe.s.ia\ (which means nothing I thing )
 
 ***
 
-this is an inital repo. the code still a bit bigged
+This is an initial repo. The code still a bit bugged
 
 
 Some details: 
